@@ -7161,3 +7161,20 @@ label.btn input[type='file'] { display: none; }
     width: calc(100% - 24px);
   }
 }
+
+/* Dark "pine" panels (host landing "Protection on every stay"): light text for contrast */
+.section--pine,
+.section--pine h2,
+.section--pine .ticks li {
+  color: #f6f1ec;
+}
+.section--pine .eyebrow {
+  color: #dda35c;
+}
+.section--pine .section-title {
+  border-bottom-color: rgba(246, 241, 236, 0.25);
+}
+.section--pine .ticks svg {
+  background: rgba(246, 241, 236, 0.14);
+  color: #dda35c;
+}
