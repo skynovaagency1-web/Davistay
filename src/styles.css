@@ -7178,3 +7178,29 @@ label.btn input[type='file'] { display: none; }
   background: rgba(246, 241, 236, 0.14);
   color: #dda35c;
 }
+
+/* Stage hero: edge to edge (lined up with the header) and always fits the first screen */
+.container.stage-wrap {
+  max-width: none;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+@media (min-width: 721px) {
+  .stage {
+    height: clamp(560px, calc(100svh - 110px), 940px);
+  }
+}
+.stage__dock .searchbar input::placeholder {
+  color: rgba(245, 239, 230, 0.82);
+}
+/* Curved carousel cards poke a few px past the viewport: stop the sideways scroll */
+html,
+body {
+  overflow-x: clip;
+}
+/* Keep the floating home clear of the headline on shorter screens */
+@media (min-width: 721px) {
+  .stage__piece {
+    width: min(520px, 46%, calc((100svh - 110px) * 0.6));
+  }
+}
