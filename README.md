@@ -86,3 +86,5 @@ Not built yet:
 - SPA routing: `wrangler.jsonc` (Cloudflare).
 
 Deploys to Cloudflare Workers (project "davistay") on every push to `main`.
+
+Live site: https://davistay.skynovaagency.workers.dev/
